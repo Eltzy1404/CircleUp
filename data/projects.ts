@@ -1,0 +1,55 @@
+
+export const PUBLIC_PROJECTS = [
+  {
+    id: 'prj-ekosistem-sampah',
+    title: 'Ekosistem Sampah Sekolah',
+    communityId: 'aksi-sosial',
+    communityName: 'Aksi Sosial',
+    ownerName: 'M. Nafiel Bahirimalik Wandani',
+    status: 'Rekrutmen',
+    workMode: 'Online',
+    deadline: '15 Mar 2027',
+    maxMembers: 5,
+    members: ['M. Nafiel Bahirimalik Wandani', 'Farah Aulia'],
+    summary:
+      'Dashboard pencatatan sampah harian kantin dan kelas dengan grafik tren mingguan untuk kampanye sekolah bersih.',
+    roles: ['Frontend Developer', 'UI/UX Designer', 'Data Visualizer'],
+    teamChannelId: 'tim-ekosistem-sampah',
+    teamChannelName: 'tim-ekosistem-sampah',
+  },
+  {
+    id: 'prj-peta-belajar',
+    title: 'Peta Ruang Belajar Publik',
+    communityId: 'webdev-muda',
+    communityName: 'WebDev Muda',
+    ownerName: 'Muhammad Zabran Assyafiq',
+    status: 'Rekrutmen',
+    workMode: 'Hybrid',
+    deadline: '20 Mar 2027',
+    maxMembers: 4,
+    members: ['Muhammad Zabran Assyafiq', 'Alya Rahma'],
+    summary:
+      'Direktori ruang belajar, perpustakaan, dan coworking ramah pelajar lengkap dengan info jam buka serta fasilitas Wi-Fi.',
+    roles: ['Frontend Developer', 'Backend Developer', 'Riset Lapangan'],
+    teamChannelId: 'tim-peta-belajar',
+    teamChannelName: 'tim-peta-belajar',
+  },
+  {
+    id: 'prj-kamus-daerah',
+    title: 'Kamus Bahasa Daerah Interaktif',
+    communityId: 'bahasa-global',
+    communityName: 'Bahasa Global',
+    ownerName: 'Nadia Putri',
+    status: 'Rekrutmen',
+    workMode: 'Online',
+    deadline: '10 Apr 2027',
+    maxMembers: 4,
+    members: ['Nadia Putri'],
+    summary:
+      'Aplikasi web ringan untuk mengenal kosakata dan ungkapan daerah Indonesia dengan pelafalan dan kuis harian.',
+    roles: ['UI/UX Designer', 'Frontend Developer', 'Kurator Bahasa'],
+    teamChannelId: 'tim-kamus-daerah',
+    teamChannelName: 'tim-kamus-daerah',
+  },
+];
+

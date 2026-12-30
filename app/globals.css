@@ -1,0 +1,189 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+      @layer base {
+        :root,
+        [data-theme="dark"] {
+          --bg-canvas: #0b0b0d;
+          --bg-surface: #121216;
+          --bg-card: #16161b;
+          --bg-elevated: #1c1c23;
+          --bg-subtle: #18181f;
+          --border-subtle: rgba(255, 255, 255, 0.07);
+          --border-strong: rgba(255, 255, 255, 0.14);
+          --text-primary: #f4f4f6;
+          --text-secondary: #a1a1aa;
+          --text-muted: #71717a;
+          --accent: #e0ff3d;
+          --accent-hover: #d3f22b;
+          --accent-ink: #0b0b0d;
+          --accent-soft: rgba(224, 255, 61, 0.12);
+          --accent-border: rgba(224, 255, 61, 0.28);
+          --accent-text: #e0ff3d;
+          --bubble-in: #1a1a22;
+          --bubble-out: rgba(224, 255, 61, 0.13);
+          --bubble-out-border: rgba(224, 255, 61, 0.28);
+        }
+
+        [data-theme="light"] {
+          --bg-canvas: #f7f7f5;
+          --bg-surface: #ffffff;
+          --bg-card: #ffffff;
+          --bg-elevated: #f2f2ef;
+          --bg-subtle: #f5f5f3;
+          --border-subtle: rgba(24, 24, 27, 0.09);
+          --border-strong: rgba(24, 24, 27, 0.16);
+          --text-primary: #18181b;
+          --text-secondary: #52525b;
+          --text-muted: #71717a;
+          --accent: #e0ff3d;
+          --accent-hover: #d4f428;
+          --accent-ink: #18181b;
+          --accent-soft: rgba(224, 255, 61, 0.34);
+          --accent-border: rgba(114, 148, 0, 0.32);
+          --accent-text: #3f5200;
+          --bubble-in: #ffffff;
+          --bubble-out: #eef9b4;
+          --bubble-out-border: rgba(114, 148, 0, 0.32);
+        }
+
+        html {
+          scroll-behavior: smooth;
+        }
+
+        body {
+          font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+          background-color: var(--bg-canvas);
+          color: var(--text-primary);
+          transition: background-color 0.2s ease, color 0.2s ease;
+        }
+
+        * {
+          border-color: var(--border-subtle);
+        }
+
+        :focus-visible {
+          outline: 2px solid var(--accent-text);
+          outline-offset: 2px;
+        }
+      }
+
+      .font-script {
+        font-family: 'Pinyon Script', cursive;
+      }
+
+      .font-mono {
+        font-family: 'JetBrains Mono', ui-monospace, monospace;
+      }
+
+      .no-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+      .no-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+
+      .cu-canvas {
+        background-color: var(--bg-canvas);
+        color: var(--text-primary);
+      }
+
+      .cu-surface {
+        background-color: var(--bg-surface);
+        color: var(--text-primary);
+      }
+
+      .cu-card {
+        background-color: var(--bg-card);
+        color: var(--text-primary);
+      }
+
+      .cu-subtle {
+        background-color: var(--bg-subtle);
+        color: var(--text-primary);
+      }
+
+      .cu-elevated {
+        background-color: var(--bg-elevated);
+        color: var(--text-primary);
+      }
+
+      .cu-text-primary {
+        color: var(--text-primary);
+      }
+
+      .cu-text-secondary {
+        color: var(--text-secondary);
+      }
+
+      .cu-text-muted {
+        color: var(--text-muted);
+      }
+
+      .cu-accent-text {
+        color: var(--accent-text);
+      }
+
+      .cu-accent-badge {
+        background-color: var(--accent-soft);
+        color: var(--accent-text);
+      }
+
+      .cu-btn-accent {
+        background-color: var(--accent);
+        color: var(--accent-ink);
+      }
+      .cu-btn-accent:hover {
+        background-color: var(--accent-hover);
+      }
+
+      .cu-btn-ghost {
+        background-color: var(--bg-subtle);
+        color: var(--text-primary);
+      }
+      .cu-btn-ghost:hover {
+        background-color: var(--bg-elevated);
+      }
+
+      .cu-input {
+        background-color: var(--bg-subtle);
+        color: var(--text-primary);
+      }
+      .cu-input::placeholder {
+        color: var(--text-muted);
+      }
+
+      .cu-bubble-in {
+        background-color: var(--bubble-in);
+        color: var(--text-primary);
+      }
+
+      .cu-bubble-out {
+        background-color: var(--bubble-out);
+        color: var(--text-primary);
+      }
+
+      .dot-grid {
+        background-color: var(--bg-subtle);
+        background-image: radial-gradient(var(--border-strong) 1px, transparent 1px);
+        background-size: 20px 20px;
+      }
+
+      @keyframes fadeUp {
+        from {
+          opacity: 0;
+          transform: translateY(10px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      .animate-fade-up {
+        animation: fadeUp 0.25s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+      }
+    
