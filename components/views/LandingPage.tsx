@@ -139,7 +139,7 @@ export function LandingPage() {
                 <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full cu-accent-badge">
                   <span className="w-2 h-2 rounded-full bg-current" />
                   <span className="font-mono text-[11px] font-semibold">
-                    IDN International Festival 2026 • Tim HiCore • Discover. Connect. Collaborate.
+                    Discover. Connect. Collaborate.
                   </span>
                 </div>
               </BlurReveal>
